@@ -1,0 +1,27 @@
+{
+ "model": "LightGBM",
+ "dataset": "A",
+ "variant": "masked",
+ "sampler": "grid",
+ "trial": 6,
+ "value": 0.30602924096560385,
+ "params": {
+  "objective": "l2",
+  "learning_rate": 0.05,
+  "num_leaves": 15,
+  "min_data_in_leaf": 20
+ },
+ "train_err": 0.25107108046598553,
+ "val_err": 0.3090424832208952,
+ "kept": 560,
+ "config": {
+  "params": {
+   "objective": "l2",
+   "learning_rate": 0.05,
+   "num_leaves": 15,
+   "min_data_in_leaf": 20,
+   "num_threads": 6
+  }
+ },
+ "seconds": 10.5
+}

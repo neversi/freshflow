@@ -1,0 +1,26 @@
+{
+ "A": {
+  "weights": {
+   "GRU": 0.1369517486007066,
+   "LightGBM": 0.4256489845546656,
+   "Mamba": 0.09089378313882795,
+   "Transformer": 0.3465054837058
+  },
+  "bias_factor": 1.0,
+  "best_single": "Transformer",
+  "fitted_on_origin_75": true,
+  "old_best": "Transformer"
+ },
+ "B": {
+  "weights": {
+   "GRU": 0.4440690015217951,
+   "LightGBM": 0.37016577999750133,
+   "Mamba": 1.0731849227556918e-17,
+   "Transformer": 0.18576521848070354
+  },
+  "bias_factor": 0.95,
+  "best_single": "GRU",
+  "fitted_on_origin_75": true,
+  "old_best": "GRU"
+ }
+}

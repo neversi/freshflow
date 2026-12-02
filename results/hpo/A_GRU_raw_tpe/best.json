@@ -1,0 +1,39 @@
+{
+ "model": "GRU",
+ "dataset": "A",
+ "variant": "raw",
+ "sampler": "tpe",
+ "trial": 29,
+ "value": 0.31020855270190656,
+ "params": {
+  "dropout": 0.28761909657487716,
+  "hidden": 64,
+  "layers": 2,
+  "head_hidden": 256,
+  "lr": 0.0008164675885123722,
+  "weight_decay": 1.3916793959232513e-05,
+  "batch_size": 512
+ },
+ "train_err": 0.3537981803894043,
+ "val_err": 0.3590248369693756,
+ "kept": 4,
+ "config": {
+  "hparams": {
+   "hidden": 64,
+   "layers": 2,
+   "head_hidden": 256,
+   "dropout": 0.28761909657487716
+  },
+  "train_config": {
+   "max_epochs": 40,
+   "patience": 8,
+   "batch_size": 512,
+   "lr": 0.0008164675885123722,
+   "weight_decay": 1.3916793959232513e-05,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "seconds": 79.5
+}

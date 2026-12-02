@@ -1,0 +1,39 @@
+{
+ "model": "Transformer",
+ "dataset": "A",
+ "variant": "raw",
+ "sampler": "tpe",
+ "trial": 4,
+ "value": 0.31805480533490144,
+ "params": {
+  "dropout": 0.19593249763961954,
+  "n_heads": 4,
+  "d_model": 32,
+  "n_layers": 1,
+  "lr": 0.00035047075708368174,
+  "weight_decay": 0.0019229718174853703,
+  "batch_size": 1024
+ },
+ "train_err": 0.3312400320030394,
+ "val_err": 0.34843463478088377,
+ "kept": 29,
+ "config": {
+  "hparams": {
+   "n_heads": 4,
+   "d_model": 32,
+   "n_layers": 1,
+   "dropout": 0.19593249763961954
+  },
+  "train_config": {
+   "max_epochs": 40,
+   "patience": 8,
+   "batch_size": 1024,
+   "lr": 0.00035047075708368174,
+   "weight_decay": 0.0019229718174853703,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "seconds": 210.3
+}

@@ -1,0 +1,35 @@
+{
+ "model": "LightGBM",
+ "dataset": "B",
+ "variant": "masked",
+ "sampler": "random",
+ "trial": 27,
+ "value": 0.23182749973954306,
+ "params": {
+  "objective": "tweedie",
+  "learning_rate": 0.11650786649190321,
+  "num_leaves": 124,
+  "min_data_in_leaf": 685,
+  "feature_fraction": 0.5417112177210093,
+  "bagging_fraction": 0.7760962349612033,
+  "lambda_l2": 0.2177229829567064,
+  "tweedie_variance_power": 1.869549102837783
+ },
+ "train_err": 0.3339782969280464,
+ "val_err": 0.42279351703606793,
+ "kept": 36,
+ "config": {
+  "params": {
+   "objective": "tweedie",
+   "learning_rate": 0.11650786649190321,
+   "num_leaves": 124,
+   "min_data_in_leaf": 685,
+   "feature_fraction": 0.5417112177210093,
+   "bagging_fraction": 0.7760962349612033,
+   "lambda_l2": 0.2177229829567064,
+   "tweedie_variance_power": 1.869549102837783,
+   "num_threads": 6
+  }
+ },
+ "seconds": 7.4
+}

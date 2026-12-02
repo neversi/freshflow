@@ -1,0 +1,41 @@
+{
+ "model": "Mamba",
+ "dataset": "A",
+ "variant": "masked",
+ "sampler": "tpe",
+ "trial": 4,
+ "value": 0.2970903929581278,
+ "params": {
+  "dropout": 0.058974708504016045,
+  "d_model": 64,
+  "d_state": 8,
+  "n_layers": 3,
+  "expand": 2,
+  "lr": 0.00011425760617527577,
+  "weight_decay": 1.3527821070347621e-05,
+  "batch_size": 1024
+ },
+ "train_err": 0.3027487465921844,
+ "val_err": 0.31139061523037587,
+ "kept": 16,
+ "config": {
+  "hparams": {
+   "d_model": 64,
+   "d_state": 8,
+   "n_layers": 3,
+   "expand": 2,
+   "dropout": 0.058974708504016045
+  },
+  "train_config": {
+   "max_epochs": 20,
+   "patience": 8,
+   "batch_size": 1024,
+   "lr": 0.00011425760617527577,
+   "weight_decay": 1.3527821070347621e-05,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "seconds": 436.7
+}

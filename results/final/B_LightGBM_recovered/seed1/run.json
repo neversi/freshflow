@@ -1,0 +1,44 @@
+{
+ "dataset": "B",
+ "model": "LightGBM",
+ "variant": "recovered",
+ "tag": "",
+ "seed": 1,
+ "n_series": 5000,
+ "config": {
+  "params": {
+   "objective": "l1",
+   "learning_rate": 0.12999852443247256,
+   "num_leaves": 70,
+   "min_data_in_leaf": 159,
+   "feature_fraction": 0.5297508482299131,
+   "bagging_fraction": 0.8022866571547611,
+   "lambda_l2": 0.7191147865445768,
+   "num_threads": 6
+  }
+ },
+ "config_source": "results/hpo/B_LightGBM_recovered_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "best_iteration_tuning": 22,
+ "best_iteration": 43,
+ "n_leaves_total": 3010,
+ "val82_clean_wape": 0.31739939911147413,
+ "wall_time_s": 15.2
+}

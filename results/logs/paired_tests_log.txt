@@ -1,0 +1,21 @@
+dataset                                                        comparison   diff     lo     hi  significant
+      A                                            LightGBM: masked - raw -1.308 -1.539 -1.062         True
+      A                                         LightGBM: recovered - raw -1.348 -1.812 -0.890         True
+      A                                                 GRU: masked - raw -1.876 -2.172 -1.538         True
+      A                                              GRU: recovered - raw -0.264 -0.620  0.078        False
+      A                                         Transformer: masked - raw -1.636 -1.949 -1.278         True
+      A                                      Transformer: recovered - raw  0.923  0.526  1.322         True
+      A                                               Mamba: masked - raw -1.533 -1.957 -1.155         True
+      A                                            Mamba: recovered - raw  0.412  0.046  0.766         True
+      A                                      pipeline - best tuned single  0.000  0.000  0.000        False
+      A pipeline - untuned best (old configuration, chosen on validation) -0.671 -0.866 -0.493         True
+      B                                            LightGBM: masked - raw -1.213 -1.477 -0.949         True
+      B                                         LightGBM: recovered - raw  2.382  2.060  2.718         True
+      B                                                 GRU: masked - raw -0.782 -1.041 -0.550         True
+      B                                              GRU: recovered - raw  1.817  1.508  2.130         True
+      B                                         Transformer: masked - raw -1.008 -1.309 -0.727         True
+      B                                      Transformer: recovered - raw  1.809  1.460  2.208         True
+      B                                               Mamba: masked - raw -0.686 -0.925 -0.474         True
+      B                                            Mamba: recovered - raw  1.460  1.166  1.777         True
+      B                                      pipeline - best tuned single -0.607 -0.719 -0.485         True
+      B pipeline - untuned best (old configuration, chosen on validation) -0.979 -1.112 -0.835         True

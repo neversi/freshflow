@@ -1,0 +1,63 @@
+{
+ "dataset": "B",
+ "model": "Mamba",
+ "variant": "recovered",
+ "tag": "",
+ "seed": 2,
+ "n_series": 5000,
+ "config": {
+  "hparams": {
+   "d_model": 64,
+   "d_state": 8,
+   "n_layers": 2,
+   "expand": 2,
+   "dropout": 0.17595388044302493
+  },
+  "train_config": {
+   "max_epochs": 20,
+   "patience": 8,
+   "batch_size": 512,
+   "lr": 0.0007003021393873558,
+   "weight_decay": 7.804166575000096e-06,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "config_source": "/content/freshflow/results/hpo/B_Mamba_masked_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "train_config": {
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 512,
+  "lr": 0.0007003021393873558,
+  "weight_decay": 7.804166575000096e-06,
+  "grad_clip": 1.0,
+  "seed": 2,
+  "min_delta": 0.0001
+ },
+ "n_params": 76205,
+ "best_epoch": 17,
+ "epochs": 25,
+ "best_epoch_tuning": 2,
+ "device": "cuda:0",
+ "val82_clean_wape": 0.2806482918674701,
+ "wall_time_s": 975.7
+}

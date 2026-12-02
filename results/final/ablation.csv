@@ -1,0 +1,14 @@
+dataset,technique,val82,test,test_wpe,note,kept
+A,"Old configuration, best single model",30.71655220569595,29.242606631145385,-5.488025964364536,Transformer,True
+A,"Tuned, best single model (mean over seeds)",30.014714724524843,29.10059523443349,-4.952020144505942,"Transformer, 3 seeds",True
+A,+ seed averaging,29.534142662349993,28.571844123958044,-4.952020144505942,"Transformer, 3 seeds",True
+A,+ equal-weight ensemble,29.858308157946706,28.43032226507585,-8.132331233463383,"GRU, LightGBM, Mamba, Transformer",False
+A,+ validation-weighted ensemble,29.745822637970342,28.57193655073807,-8.822055346607053,"{""GRU"": 0.14, ""LightGBM"": 0.43, ""Mamba"": 0.09, ""Transformer"": 0.35}",False
+A,+ bias factor k = 1.00,29.534142662349993,28.571844123958044,-4.952020144505942,on the pipeline so far,False
+A,"LightGBM masked, all 50,000 series (scored on dev)",30.58835092113074,30.21588545469661,-13.465416084216875,scale row,False
+B,"Old configuration, best single model",22.80792543469852,23.396927375360626,-6.441937673642735,GRU,True
+B,"Tuned, best single model (mean over seeds)",23.20175915678181,23.34720052879288,-6.219742294106742,"GRU, 3 seeds",False
+B,+ seed averaging,22.551964236756373,23.024916025713534,-6.2197422941067435,"GRU, 3 seeds",True
+B,+ equal-weight ensemble,22.638743571241523,22.546669020322454,-2.8386520233294203,"GRU, LightGBM, Mamba, Transformer",False
+B,+ validation-weighted ensemble,22.372481117210317,22.417930130741446,-2.8442688696211906,"{""GRU"": 0.44, ""LightGBM"": 0.37, ""Mamba"": 0.0, ""Transformer"": 0.19}",True
+B,+ bias factor k = 0.95,22.415842384139026,22.94708506958518,-7.702055426140139,on the pipeline so far,False

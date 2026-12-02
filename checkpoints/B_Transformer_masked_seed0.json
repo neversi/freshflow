@@ -1,0 +1,19 @@
+{
+ "model": "Transformer",
+ "hparams": {
+  "n_heads": 2,
+  "d_model": 128,
+  "n_layers": 3,
+  "dropout": 0.14829910770311838
+ },
+ "train_config": {
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 2048,
+  "lr": 0.0003020973852589989,
+  "weight_decay": 0.005031741709853937,
+  "grad_clip": 1.0,
+  "seed": 0,
+  "min_delta": 0.0001
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "model": "LightGBM",
+ "dataset": "B",
+ "variant": "masked",
+ "sampler": "grid",
+ "trial": 25,
+ "value": 0.23399669696591519,
+ "params": {
+  "objective": "tweedie",
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "min_data_in_leaf": 300
+ },
+ "train_err": 0.3633799334098172,
+ "val_err": 0.4233890148017705,
+ "kept": 86,
+ "config": {
+  "params": {
+   "objective": "tweedie",
+   "learning_rate": 0.05,
+   "num_leaves": 31,
+   "min_data_in_leaf": 300,
+   "num_threads": 6
+  }
+ },
+ "seconds": 6.4
+}

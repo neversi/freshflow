@@ -1,0 +1,44 @@
+{
+ "dataset": "A",
+ "model": "LightGBM",
+ "variant": "masked",
+ "tag": "",
+ "seed": 0,
+ "n_series": 5000,
+ "config": {
+  "params": {
+   "objective": "l1",
+   "learning_rate": 0.04290245174699826,
+   "num_leaves": 21,
+   "min_data_in_leaf": 23,
+   "feature_fraction": 0.5122110454428648,
+   "bagging_fraction": 0.9672554993356656,
+   "lambda_l2": 0.015074554081290653,
+   "num_threads": 6
+  }
+ },
+ "config_source": "results/hpo/A_LightGBM_masked_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "best_iteration_tuning": 910,
+ "best_iteration": 1209,
+ "n_leaves_total": 25389,
+ "val82_clean_wape": 0.30593149123064634,
+ "wall_time_s": 54.4
+}

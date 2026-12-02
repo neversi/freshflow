@@ -1,0 +1,33 @@
+{
+ "model": "LightGBM",
+ "dataset": "A",
+ "variant": "masked",
+ "sampler": "tpe",
+ "trial": 56,
+ "value": 0.30593149123064634,
+ "params": {
+  "objective": "l1",
+  "learning_rate": 0.04290245174699826,
+  "num_leaves": 21,
+  "min_data_in_leaf": 23,
+  "feature_fraction": 0.5122110454428648,
+  "bagging_fraction": 0.9672554993356656,
+  "lambda_l2": 0.015074554081290653
+ },
+ "train_err": 0.24516995827095703,
+ "val_err": 0.30034693795175915,
+ "kept": 910,
+ "config": {
+  "params": {
+   "objective": "l1",
+   "learning_rate": 0.04290245174699826,
+   "num_leaves": 21,
+   "min_data_in_leaf": 23,
+   "feature_fraction": 0.5122110454428648,
+   "bagging_fraction": 0.9672554993356656,
+   "lambda_l2": 0.015074554081290653,
+   "num_threads": 6
+  }
+ },
+ "seconds": 25.8
+}

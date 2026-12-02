@@ -1,0 +1,21 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.smoke/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data: raw datasets are downloaded by `make data`, never committed. Only the small sample is tracked.
+data/*
+!data/sample/
+
+# Optuna study databases (trials are exported to results/hpo/*/trials.csv)
+*.db

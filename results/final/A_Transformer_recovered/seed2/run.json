@@ -1,0 +1,62 @@
+{
+ "dataset": "A",
+ "model": "Transformer",
+ "variant": "recovered",
+ "tag": "",
+ "seed": 2,
+ "n_series": 5000,
+ "config": {
+  "hparams": {
+   "n_heads": 2,
+   "d_model": 128,
+   "n_layers": 3,
+   "dropout": 0.1733399129580254
+  },
+  "train_config": {
+   "max_epochs": 40,
+   "patience": 8,
+   "batch_size": 2048,
+   "lr": 0.00037013784382379137,
+   "weight_decay": 0.00031020149203529724,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "config_source": "/content/freshflow/results/hpo/A_Transformer_masked_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "train_config": {
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 2048,
+  "lr": 0.00037013784382379137,
+  "weight_decay": 0.00031020149203529724,
+  "grad_clip": 1.0,
+  "seed": 2,
+  "min_delta": 0.0001
+ },
+ "n_params": 609269,
+ "best_epoch": 7,
+ "epochs": 15,
+ "best_epoch_tuning": 5,
+ "device": "cuda:0",
+ "val82_clean_wape": 0.325095571294761,
+ "wall_time_s": 110.2
+}

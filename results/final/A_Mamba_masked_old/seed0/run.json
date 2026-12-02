@@ -1,0 +1,57 @@
+{
+ "dataset": "A",
+ "model": "Mamba",
+ "variant": "masked",
+ "tag": "old",
+ "seed": 0,
+ "n_series": 5000,
+ "config": {
+  "hparams": {},
+  "train_config": {
+   "max_epochs": 60,
+   "patience": 8,
+   "batch_size": 1024,
+   "lr": 0.0005,
+   "weight_decay": 0.0001,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "config_source": "pre-tuning defaults",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "train_config": {
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 1024,
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "seed": 0,
+  "min_delta": 0.0001
+ },
+ "n_params": 82997,
+ "best_epoch": 9,
+ "epochs": 17,
+ "best_epoch_tuning": 5,
+ "device": "cuda:0",
+ "val82_clean_wape": 0.3131817201648365,
+ "wall_time_s": 418.7
+}

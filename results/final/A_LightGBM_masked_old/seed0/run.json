@@ -1,0 +1,37 @@
+{
+ "dataset": "A",
+ "model": "LightGBM",
+ "variant": "masked",
+ "tag": "old",
+ "seed": 0,
+ "n_series": 5000,
+ "config": {
+  "params": {
+   "objective": "tweedie"
+  }
+ },
+ "config_source": "pre-tuning defaults",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "best_iteration_tuning": 233,
+ "best_iteration": 263,
+ "n_leaves_total": 8153,
+ "val82_clean_wape": 0.31497582456491896,
+ "wall_time_s": 18.8
+}

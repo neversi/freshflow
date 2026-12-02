@@ -1,0 +1,86 @@
+{
+ "dataset": "A",
+ "model": "Mamba",
+ "variant": "masked",
+ "slice": "dev",
+ "seed": 0,
+ "wall_time_s": 1927.7,
+ "n_params": 82997,
+ "hparams": {},
+ "train_config": {
+  "max_epochs": 15,
+  "patience": 8,
+  "batch_size": 1024,
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "seed": 0,
+  "min_delta": 0.0001
+ },
+ "device": "cuda",
+ "n_series": 5000,
+ "n_hist": 17,
+ "n_future": 10,
+ "n_static": 23,
+ "features": {
+  "hist": [
+   "y_scaled",
+   "weekday_0",
+   "weekday_1",
+   "weekday_2",
+   "weekday_3",
+   "weekday_4",
+   "weekday_5",
+   "weekday_6",
+   "discount",
+   "holiday_flag",
+   "activity_flag",
+   "precpt",
+   "avg_temperature",
+   "avg_humidity",
+   "avg_wind_level",
+   "stockout_share",
+   "stockout_onset"
+  ],
+  "future": [
+   "weekday_0",
+   "weekday_1",
+   "weekday_2",
+   "weekday_3",
+   "weekday_4",
+   "weekday_5",
+   "weekday_6",
+   "discount",
+   "holiday_flag",
+   "activity_flag"
+  ],
+  "static": [
+   "log1p_scale",
+   "zero_share",
+   "cv",
+   "emb_city_id[4]",
+   "emb_management_group_id[4]",
+   "emb_first_category_id[4]",
+   "emb_second_category_id[4]",
+   "emb_third_category_id[4]"
+  ]
+ },
+ "loss": "scale-weighted L1 on scaled values = MAE in sale units / mean train-window scale; masked: target days with any stockout hour get weight 0",
+ "scaling": "y / max(mean of 28 history days, 0.1)",
+ "origins": {
+  "train": [
+   27,
+   75
+  ],
+  "val": 82,
+  "test": 89
+ },
+ "torch": "2.14.1+cu130",
+ "epochs": 15,
+ "best_epoch": 8,
+ "best_val_loss": 0.35668881868821545,
+ "train_time_s": 1927.3761808872223,
+ "scale_ref": 0.9883369207382202,
+ "n_train_windows": 245000,
+ "n_val_windows": 5000
+}

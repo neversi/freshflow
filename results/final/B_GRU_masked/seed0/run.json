@@ -1,0 +1,62 @@
+{
+ "dataset": "B",
+ "model": "GRU",
+ "variant": "masked",
+ "tag": "",
+ "seed": 0,
+ "n_series": 5000,
+ "config": {
+  "hparams": {
+   "hidden": 64,
+   "layers": 1,
+   "head_hidden": 256,
+   "dropout": 0.2954752725358
+  },
+  "train_config": {
+   "max_epochs": 40,
+   "patience": 8,
+   "batch_size": 1024,
+   "lr": 0.0006692693557423848,
+   "weight_decay": 0.0015111110559528258,
+   "grad_clip": 1.0,
+   "seed": 0,
+   "min_delta": 0.0001
+  }
+ },
+ "config_source": "/content/freshflow/results/hpo/B_GRU_masked_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "train_config": {
+  "max_epochs": 60,
+  "patience": 8,
+  "batch_size": 1024,
+  "lr": 0.0006692693557423848,
+  "weight_decay": 0.0015111110559528258,
+  "grad_clip": 1.0,
+  "seed": 0,
+  "min_delta": 0.0001
+ },
+ "n_params": 69107,
+ "best_epoch": 4,
+ "epochs": 12,
+ "best_epoch_tuning": 4,
+ "device": "cuda:0",
+ "val82_clean_wape": 0.22837314058735655,
+ "wall_time_s": 88.0
+}

@@ -1,0 +1,44 @@
+{
+ "dataset": "B",
+ "model": "LightGBM",
+ "variant": "raw",
+ "tag": "",
+ "seed": 2,
+ "n_series": 5000,
+ "config": {
+  "params": {
+   "objective": "l2",
+   "learning_rate": 0.03285804818799468,
+   "num_leaves": 15,
+   "min_data_in_leaf": 275,
+   "feature_fraction": 0.5276875631853466,
+   "bagging_fraction": 0.8020628499454457,
+   "lambda_l2": 7.3139658839102255,
+   "num_threads": 6
+  }
+ },
+ "config_source": "results/hpo/B_LightGBM_raw_tpe/best.json",
+ "protocol": {
+  "tuning": {
+   "train": [
+    27,
+    68
+   ],
+   "es_origin": 75,
+   "scored_origin": 82
+  },
+  "final": {
+   "train": [
+    27,
+    75
+   ],
+   "es_origin": 82,
+   "predicted": 89
+  }
+ },
+ "best_iteration_tuning": 159,
+ "best_iteration": 426,
+ "n_leaves_total": 6390,
+ "val82_clean_wape": 0.23966991791322065,
+ "wall_time_s": 18.0
+}

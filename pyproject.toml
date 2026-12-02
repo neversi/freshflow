@@ -1,0 +1,43 @@
+[project]
+name = "freshflow"
+version = "1.0.0"
+description = "Stockout-aware 7-day demand forecasting for fresh retail (FreshRetailNet-50K and FreshRetailNet-LT)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["needs_data: requires the built dataset caches (make data)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E731", "E402", "E501", "E741"]  # long docstrings/comments are kept; ruff format governs code width
+
+[tool.ruff.lint.isort]
+known-first-party = ["freshflow"]
